@@ -1,6 +1,5 @@
 <b>Below is a listing of frequently asked questions and their answers.  We will keep updating this section as we get feedback and common questions from the community.</b>
 
-## Q&A
 1. <b>Q – What does ChIP-AP stand for?</b>  
 	<b>A –</b> ChIP-Seq Analysis Pipeline
 
