@@ -151,7 +151,7 @@ Now down to the “meat” of the installation!
 
         ... and the first window of the wizard will appear (below). The wizard will ask you questions sequentially to acquire all the data it needs for a successful run. Below also is a snapshot of the windows you will see throughout the wizard process.
 
-        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/Linux/Linux_21.PNG>
+        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/chipap_wizard_guide.png>
 
     <br>
     <br>
@@ -162,7 +162,7 @@ Now down to the “meat” of the installation!
 
         ... and the dashboard will appear (below) wherein you can fill in all required information.  NOTE:  For you to use the dashboard you need to have a minimum screen resolution of at least 1920x1080.  If it is less than this, then all the dashboard elements will not appear on the screen and hence will be unusable.  So either use an external monitor with a resolution of 1920x1080 or larger, or the wizard.
 
-        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/Linux/Linux_23.PNG>
+        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/chipap_dashboard_guide.png>
     
 <br>
 
