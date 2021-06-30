@@ -204,7 +204,7 @@ unbeknownst to you later
         
         Once the wizard appears, the wizard will ask you questions sequentially to acquire all the data it needs for a successful run. Below also is a snapshot of the windows you will see throughout the wizard process.
 
-        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/MacOS/MacOS_32.PNG>
+        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/chipap_wizard_guide.png>
 
         <br>
         <br>
@@ -215,7 +215,7 @@ unbeknownst to you later
 
         ... and the dashboard will appear (below) wherein you can fill in all required information. 
 
-        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/MacOS/MacOS_34.PNG>
+        <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/chipap_dashboard_guide.png>
 
         NOTE: For you to use the dashboard you need to have a minimum screen resolution of at least 1920x1080. If it is less than this, then all the dashboard elements will not appear on the screen and hence will be unusable. So either use an external monitor with a resolution of 1920x1080 or larger, or the wizard.
 
