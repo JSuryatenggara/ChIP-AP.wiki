@@ -1387,10 +1387,10 @@ There are a couple of things to look for to answer this question. 1, the fingerp
 
 
 ## Version Update Changelogs
-Version 4.1
+**Version 4.1**
 - Published version of ChIP-AP. First version to be released on GitHub.
 
-Version 5.0
+**Version 5.0**
 - Second version to be released on GitHub.
 - Peak type "unsure" is now available as an optional argument for the --peak flag.
     - When peak type is "unsure", ChIP-AP will run twice, sequentially, not altogether.
