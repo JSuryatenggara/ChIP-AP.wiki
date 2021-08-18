@@ -814,6 +814,8 @@ If you have a custom settings table made and provided it as input, then ChIP-AP 
 
 Below is an example of setting table file in its default-setting state:
 
+**Note:** When running GEM, to ensure absolute reproducibility of all results every single run, you **MUST** add the flag "--t 1" to the DST below. When GEM is run in multi-threaded mode, its results are not reproducible over multiple runs even with the same parameters (although they are very close to each other). This is an issue we raised with the developers and is out of our hands. We highly doubt they will fix this aspect of GEM's behaviour. Therefore if 100% reproducibility of results is key for you, run in single-threaded mode only - even if it will take longer to run.
+
 | program | argument |
 |-|-|
 | <b>fastqc1 | -q |
