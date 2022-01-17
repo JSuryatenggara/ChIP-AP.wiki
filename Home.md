@@ -2,6 +2,8 @@
 
 Welcome to the ChIP-AP wiki!
 
+ChIP-AP is now published! Check it out here: https://academic.oup.com/bib/advance-article/doi/10.1093/bib/bbab537/6489109
+
 From here (and on the right) you will find the different guides and tutorials for different aspects of ChIP-AP from detailed setup, to Q&A's and guides on interpreting ChIP-AP's output directory structure.
 
 For an overview of ChIP-AP, refer to our [guide](https://github.com/JSuryatenggara/ChIP-AP/wiki/ChIP-AP-Guide).
