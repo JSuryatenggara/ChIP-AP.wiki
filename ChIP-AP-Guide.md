@@ -1474,6 +1474,7 @@ Version 5.0
     - Informing users of newer version of ChIP-AP script(s) available on GitHub.
 
 Version 5.1
+- Third version to be released on GitHub
 - Peak reproducibility (IDR) calculations are now intergrated into ChIP-AP pipeline
     - Using the IDR module, calculates IDR value of each peak in the full peak list: dataset_name_all_peaks_calculated.tsv
 - Reads aligned chr_alt, chr_fix, chrN_random, chrUn, and chrM in externally aligned .bam files are now properly filtered out
