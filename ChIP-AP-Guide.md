@@ -1478,6 +1478,12 @@ Version 5.1
     - Using the IDR module, calculates IDR value of each peak in the full peak list: dataset_name_all_peaks_calculated.tsv
 - Reads aligned chr_alt, chr_fix, chrN_random, chrUn, and chrM in externally aligned .bam files are now properly filtered out
 
+Version 5.2
+- Fourth version to be released on GitHub
+- ChIP-AP is now published in Briefings in Bioinformatics! Check our paper to get more insight on how it can be very useful for your ChIP-seq!
+- Fixed a bug in GEM peak caller where ChIP and control files flags and arguments sometimes are buggy when multiple replicates are involved
+- 'overwrite=t' is added to bbduk.sh command line to allow overwriting if any of its output file already exist 
+- Fixed a bug in script Genrich.py where ChIP and control files flags and arguments sometimes are buggy when -adjustp flag is not in use
 
 <br>
 
