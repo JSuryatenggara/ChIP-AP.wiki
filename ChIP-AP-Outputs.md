@@ -892,7 +892,7 @@ Below is an example of setting table file in its default-setting state:
 |-|-|
 | <b>fastqc1 | -q |
 | <b>clumpify | dedupe spany addcount qout=33 fixjunk |
-| <b>bbduk | ktrim=l hdist=2 |
+| <b>bbduk | ktrim=r k=21 mink=8 hdist=2 hdist2=1 |
 | <b>trimmomatic | LEADING:20 SLIDINGWINDOW:4:20 TRAILING:20 MINLEN:20 |
 | <b>fastqc2 | -q |
 | <b>bwa_mem |  |
