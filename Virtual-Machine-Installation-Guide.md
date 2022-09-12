@@ -56,7 +56,7 @@ By its nature, running a 2nd OS through virtualization will demand very capable 
 ### Configuring VirtualBox
 
 1. Once you start VirtualBox, the base screen will appear.
-    At this stage, download the pre-configured Linux guest VM image from our dropbox https://www.dropbox.com/s/4d3adb6ckof5rti/ChIP-AP_Ubuntu_LTS2004.vhd (100Gb download)
+    At this stage, download the pre-configured Linux guest VM image from our dropbox (https://www.dropbox.com/s/5pm0lcf3gl616oy/ChIP-AP_Ubuntu_LTS2004.vhd) (100Gb download)
 
     <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/VM/VM_6.PNG>
     
