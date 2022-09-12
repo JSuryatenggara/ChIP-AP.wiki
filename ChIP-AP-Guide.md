@@ -1,6 +1,6 @@
 <img src=https://raw.githubusercontent.com/JSuryatenggara/ChIP-AP/storage/images/ChIP-AP_logo.png>
 
-This documentation is available as a pdf [here](https://github.com/JSuryatenggara/ChIP-AP/blob/main/Guides/ChIP-AP%20Documentation.pdf).
+This documentation is available as a pdf (https://github.com/JSuryatenggara/ChIP-AP/blob/main/Guides/ChIP-AP%20Documentation.pdf).
 
 ## Introduction
 ChIP-Seq is a technique used to analyze protein-DNA interactions and identify the binding sites of said protein. Briefly, protein is fixed/attached to the DNA, then, samples are fragmented and a pull-down is performed with an anti-body targeted to the protein of interest to extract the protein-DNA complexes where binding to DNA has occurred. The samples are then sequenced and analyzed. A key step in the bioinformatics analysis is the calling of “peaks,” or regions of enrichment, corresponding to binding sites of the protein to the DNA.
@@ -86,11 +86,11 @@ ChIP-AP has been designed to be as simple as possible to run for end-users be th
 ### Pre-Configured Images and Available Online Portal
 For users who do not wish to try to configure things on their own, we provide 2 usage options:
 
-1. Users can download a pre-configured virtual-machine image to run in VirtualBox (Oracle VM VirtualBox). A detailed tutorial can be found on our wiki [here](https://github.com/JSuryatenggara/ChIP-AP/wiki/Virtual-Machine-Installation-Guide). 
+1. Users can download a pre-configured virtual-machine image to run in VirtualBox (Oracle VM VirtualBox). A detailed tutorial can be found on our wiki (https://github.com/JSuryatenggara/ChIP-AP/wiki/Virtual-Machine-Installation-Guide). The pre-configured image can be downloaded from (https://www.dropbox.com/s/5pm0lcf3gl616oy/ChIP-AP_Ubuntu_LTS2004.vhd).
 
 2. Users can use the [Cancer Science Institute of Singapore’s Next-Generation Sequencing Portal](https://csibioinfo.nus.edu.sg/csingsportal/login/home.php) (CSI NGS Portal, (An et al., 2020)).
 
-    Using the NGS Portal, users can upload their data to a secure processing server, setup a ChIP-AP run, and wait for the results. This option does not require users to set anything up on their local machines, simply upload your data and use the service. Data uploaded is accessible only to your user account and not shared publically. Data and analyses are deleted from the server after 30 days. This is an ideal option if you will only do 1/2 analyses or do not have the hardware to run ChIP-AP yourself – and can be done without a bioinformaticians input. The pipeline will run with default parameters and so no configuration is required although the option to upload the custom settings table does still exist (more details on this later and in our detailed documentation).
+    Using the NGS Portal, users can upload their data to a secure processing server, setup a ChIP-AP run, and wait for the results. This option does not require users to set anything up on their local machines, simply upload your data and use the service. Data uploaded is accessible only to your user account and not shared publicly. Data and analyses are deleted from the server after 30 days. This is an ideal option if you will only do 1/2 analyses or do not have the hardware to run ChIP-AP yourself – and can be done without a bioinformaticians input. The pipeline will run with default parameters and so no configuration is required although the option to upload the custom settings table does still exist (more details on this later and in our detailed documentation).
 <br>
 
 ### Installing ChIP-AP on local machine or laptop
@@ -141,7 +141,7 @@ In each of these entry fields, user may key in the flag arguments as they are wr
 | <nobr><b>Argument/Flag</b></nobr> | <nobr><b>Possible Values</b></nobr> | <nobr><b>Detailed Explanation</b></nobr> |
 |-|-|-|
 | <nobr>--mode</nobr> | <nobr>single / paired</nobr> | Single-end or paired-end sequencing analysis. If a paired-end run, files will typically be labelled ending in *_R1 and *_R2 before the file extension. If these labels aren’t present then likely, you have single-ended sequencing data and select the “single” option. |
-| <nobr>--genome</nobr> | <nobr>[directory]</nobr> | Your genome folder directory. Requires full path, not relative path. This is the folder where the pre-computed genome alignment and processing files are saved. These genomes can be downloaded from (https://www.dropbox.com/s/ioqd3hwdahh9xon/genomes.zip) or instead you can compute your own (a guide for this is coming soon actually… Keep an eye on the wiki…) |
+| <nobr>--genome</nobr> | <nobr>[directory]</nobr> | Your genome folder directory. Requires full path, not relative path. This is the folder where the pre-computed genome alignment and processing files are saved. These genomes can be downloaded from (https://www.dropbox.com/s/ioqd3hwdahh9xon/genomes.zip) or instead you can compute your own (in our GitHub guides directory, look for ChIP-AP_genome_guide) |
 | <nobr>--output</nobr> | <nobr>[directory]</nobr> | Your desired output folder. Requires full path, not relative path. |
 | <nobr>--setname</nobr> | <nobr>[text]</nobr> | The prefix to label output and intermediate files (no space allowed). ChIP-AP will rename all processed data files to have this “setname” prefix. |
 
@@ -154,7 +154,7 @@ In each of these entry fields, user may key in the flag arguments as they are wr
 | <nobr>--chipR2</nobr> | [repl1 repl2 …] | [ Paired-end Only ] Your ChIP datasets second read: ordered by replicate, separated by space. Best to include full path rather than relative paths. |
 | <nobr>--ctrlR1</nobr> | <nobr>[repl1 repl2 …]</nobr> | Your control datasets: ordered by replicate, separated by space. Best to include full path rather than relative paths. |
 | <nobr>--ctrlR2</nobr> | <nobr>[repl1 repl2 …]</nobr> | [ Paired-end Only ] Your control datasets second read: ordered by replicate, separated by space. Best to include full path rather than relative paths. |
-| <nobr>--sample</nobr> | <nobr>[file]</nobr> | Rather than including the input sample file names and paths on the commandline, one can make a sample table containing the same information and input this instead. The sample-table is a 4*n-sized table (with n = number of replicates) containing the absolute paths to each of your ChIP and control replicates (See below for more information regarding this file and its layout). <br>When this option is used, this table will disregard any assigned values to --chipR1, --chipR2, --ctrlR1, and --ctrlR2. |
+| <nobr>--sample</nobr> | <nobr>[file]</nobr> | Rather than including the input sample file names and paths on the command line, one can make a sample table containing the same information and input this instead. The sample-table is a 4*n-sized table (with n = number of replicates) containing the absolute paths to each of your ChIP and control replicates (See below for more information regarding this file and its layout). <br>When this option is used, this table will disregard any assigned values to --chipR1, --chipR2, --ctrlR1, and --ctrlR2. |
 | <nobr>--setting</nobr> | <nobr>[file]</nobr> | [ For Advanced Users ONLY ] The settings-table allows you to fine-tune the behaviour of every program as part of ChIP-AP. Hence very disasterous if you get wrong! If you are unsure even a little about what you’re doing, then stick to default settings please – this goes even for bioinformaticians. <br>This txt file is a 2*n-sized table (with n = number of replicates) containing custom arguments for every program as part of ChIP-AP. The default settings table is provided in the genome folder. You can COPY this file and make changes as necessary. To use your customs settings table, provide full path to updated txt file. |
 | <nobr>--ref</nobr> | hg19 / hg38 /<br> mm9 / mm10 /<br> dm6 / sacCer3 | Your sample genome reference build. Default is hg38 (human). The genomes listed to the left are provided, pre-calculated by us and are the only genomes used and tested for now. We will provide added functionality soon to add your own custom genome to ChIP-AP. <br>Watch this space (actually the github…)! |
 | <nobr>--motif</nobr> | <nobr>[file]</nobr> | Your predicted/known motif file, in HOMER matrix format (.motif). If provided, once peaks are called, HOMER motif discovery will be run on the total called peak set for this motif. Many users prefer MEME-ChIP instead… we know… WIP :) |
@@ -822,7 +822,7 @@ Below is an example of setting table file in its default-setting state:
 |-|-|
 | <b>fastqc1 | -q |
 | <b>clumpify | dedupe spany addcount qout=33 fixjunk |
-| <b>bbduk | ktrim=l hdist=2 |
+| <b>bbduk | ktrim=r k=21 mink=8 hdist=2 hdist2=1 |
 | <b>trimmomatic | LEADING:20 SLIDINGWINDOW:4:20 TRAILING:20 MINLEN:20 |
 | <b>fastqc2 | -q |
 | <b>bwa_mem |  |
@@ -848,7 +848,7 @@ Below however is a listing of the values listed above in the default-settings wi
 |-|-|-|
 | fastqc | -q | This flag prevents FastQC from printing progress status in the terminal |
 | clumpify | dedupe<br>spany<br>addcount<br>qout=33<br> | These parameters are added since they instruct clumpify to remove optical duplicates (dedupe spany) and count the reads input. Clumpify will automatically optimize compression of output gz files with no additional parameters. qout=33 is used to convert the fastq base calling score into phred33 format in case the input data still uses the old phred64 format. fixjunk is used so that clumpify will attempt to repair reads with broken attributes, preventing errors to occur down the pipeline |
-| bbduk | ktrim=l<br>hdist=2 | The flag ktrim=l will instruct bbduk to operate in lef-trimming mode for matched adaptor kmers, ie, trim from the left/5’ end of the read. The flag hdist=2 flag instructs bbduk to use a hamming distance of 2 when processing kmers. |
+| bbduk | ktrim=r<br>k=21<br>mink=8<br>hdist=2<br>hdist2=1 | The flag ktrim=r will instruct bbduk to operate in right-trimming mode for matched adaptor kmers (i.e., trim from the right / 3’ end of read). The flags k=21 and mink=8 set the full-length k-mer to 21 bases, which can gradually shorten down to 8 bases when scanning read ends. The flags hdist=2 and hdist2=1 instructs bbduk to use a hamming distance of 2 when processing full-length k-mers, and 1 when processing shorter -kmers. |
 | Trimmomatic | LEADING:20 SLIDINGWINDOW:4:20 TRAILING:20 MINLEN:20 | These 4 flags and parameters instruct Trimmomatic (T) on how to trim reads. The LEADING:20 flag directs T to remove bases at the 5’ start of the read with PHRED scores <20. Likewise, TRAILING:20 instructs T to do the same but for the 3’ end of the read. The SLIDINGWINDOW:4:20 paramater instructs T to use a sliding window of 4bp, and to scan the entire read and when the average PHRED score drops below 20, then T will trim the remainder of the read at that point. Finally, the MINLEN:20 flag instructs T to drop all trimmed reads with a length <20bp as we believe shorter reads will likely map more ambiguously to the genome and not be informative. |
 | samtools view | -q 20 | This option instructs samtools to remove all aligned reads with a MAPQ score < 20. This is seen as an optional but recommended step to remove reads with less favourable mapping scores. For more information on MAPQ scores, search online as that discussion is beyond the scope of this explanation. |
 | GEM | -Xmx10G<br>--k_min 8<br>--k_max 12 | As GEM is java jar package, the amount of ram required to run needs to be specified. For this, the -Xmx10G flag is used which allocates 10Gb of ram for GEM to run. This can (and probably) should be increased if your system has the ram to accommodate it, to avoid any potential issues with out of memory errors and crashes. The –k_min and –k_max flags instruct GEM to search for kmers between 8 and 12bp. Depending on your datset you may need to change this, but for defaults these values will suffice. |
@@ -1485,6 +1485,32 @@ Version 5.2
 - Fixed a bug in GEM peak caller where ChIP and control files flags and arguments sometimes are buggy when multiple replicates are involved
 - 'overwrite=t' is added to bbduk.sh command line to allow overwriting if any of its output file already exist 
 - Fixed a bug in script Genrich.py where ChIP and control files flags and arguments sometimes are buggy when -adjustp flag is not in use
+
+Version 5.3
+- Fifth version to be released on GitHub
+    - Fixed issue where GEM was given a non-integer value for its -t flag argument
+
+Version 5.4
+- Sixth version to be released on GitHub
+    - --fcmerge flag will now automatically be activated when the number of ChIP samples
+are unequal to control samples without requiring any user prompt.
+- chipap_installer.py now works for anaconda installed under a different parent directory
+name other than “anaconda3”
+    - Upon not finding “anaconda3” parent directory name, the installer will attempt to
+recognize the actual parent directory name, in which file bin/conda is located.
+    - As a failsafe measure, upon still being unable to find anaconda parent directory, the
+installer will prompt the user to manually key in the full path to anaconda parent
+directory, before proceeding with the installation.
+- The .yaml files for ChIP-AP installation have been updated
+    - The R version the line “r-base=3.2.2=0” trying to install cannot be found anymore in
+anaconda. To fix this issue, and possibly similar issues in the future, the line has now
+been simplified to be able to flexibly find and install any compatible R version:
+        - “r-base=3.2.2=0” changed to “r”
+- default_settings_table.tsv has been updated
+    - Due to the prevalence of Illumina NGS in the field, the default arguments for adapter
+trimming by BBDuk has been changed to better trim read-through adapter sequences
+at the 3’ end of reads:
+        - “ktrim=l hdist=2” changed to “ktrim=r k=21 mink=8 hdist=2 hdist2=1”
 
 <br>
 
