@@ -35,7 +35,7 @@ ChIP-AP is a fully automated ChIP-seq data processing and analysis pipeline:
 ## Computational requirements
 <b>OS</b> – Linux (Ubuntu-variants 16.04+ tested), MacOS (10.13+), Windows 10 (v1903+)
 
-<b>CPU</b> – (minimum) Quad-Core Intel/AMD CPU, (recommended) Octa-Core Intel/AMD CPU. ChIP-AP will NOT run on newer Apple Silicone (M1) CPU’s – not yet anyways…
+<b>CPU</b> – (minimum) Quad-Core Intel/AMD CPU, (recommended) Octa-Core Intel/AMD CPU. Apple Silicon Macs are also compatible through Rosetta 2. 
 
 <b>RAM</b> – (minimum) 8Gb, (recommended) 16Gb+
 
