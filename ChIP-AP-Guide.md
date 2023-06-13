@@ -83,14 +83,11 @@ For peak calling, peaks are called as ChIP over control.
 ## Software Installation
 ChIP-AP has been designed to be as simple as possible to run for end-users be they bioinformaticians or wet-lab biologists with no coding experience. For non-experienced users however, there is a little command-line dabbling required in order to get everything set up just right unfortunately. Thankfully, we have prepared full installation guides located on our github wiki page for your operating system (OS) of choice (up at the top you'll find a little "Wiki" tab). These are complete step-by-step guides with accompanying screenshots to walk users through every step of the installation processes. For fresh installations, we have not encountered issues when following our installation instructions accurately. If you have previous instalaltions of configurations, some tweaking may be necessary to get everything to work right – just be aware. Below are brief installation notes for reference only see detailed wiki pages for installation instructions for your system.
 
-### Pre-Configured Images and Available Online Portal
-For users who do not wish to try to configure things on their own, we provide 2 usage options:
+### Pre-Configured Image
+For users who do not wish to try to configure things on their own, we provide a preconfigured virtual machine image for download and use. Users can download a pre-configured virtual-machine image to run in VirtualBox (Oracle VM VirtualBox). A detailed tutorial can be found on our wiki (https://github.com/JSuryatenggara/ChIP-AP/wiki/Virtual-Machine-Installation-Guide). The pre-configured image can be downloaded from (https://www.dropbox.com/s/jx4pntljajsahbj/ChIP-AP_Ubuntu_LTS2004.vhd?dl=0).
 
-1. Users can download a pre-configured virtual-machine image to run in VirtualBox (Oracle VM VirtualBox). A detailed tutorial can be found on our wiki (https://github.com/JSuryatenggara/ChIP-AP/wiki/Virtual-Machine-Installation-Guide). The pre-configured image can be downloaded from (https://www.dropbox.com/s/5pm0lcf3gl616oy/ChIP-AP_Ubuntu_LTS2004.vhd).
+We do recommend installing ChIP-AP locally on your machine though. 
 
-2. Users can use the [Cancer Science Institute of Singapore’s Next-Generation Sequencing Portal](https://csibioinfo.nus.edu.sg/csingsportal/login/home.php) (CSI NGS Portal, (An et al., 2020)).
-
-    Using the NGS Portal, users can upload their data to a secure processing server, setup a ChIP-AP run, and wait for the results. This option does not require users to set anything up on their local machines, simply upload your data and use the service. Data uploaded is accessible only to your user account and not shared publicly. Data and analyses are deleted from the server after 30 days. This is an ideal option if you will only do 1/2 analyses or do not have the hardware to run ChIP-AP yourself – and can be done without a bioinformaticians input. The pipeline will run with default parameters and so no configuration is required although the option to upload the custom settings table does still exist (more details on this later and in our detailed documentation).
 <br>
 
 ### Installing ChIP-AP on local machine or laptop
