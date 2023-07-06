@@ -13,7 +13,7 @@ For _**VERY**_ detailed documentation of ChIP-AP's outputs and the inner working
 _**Installation instructions for advanced users can be found on the github's [main page](https://github.com/JSuryatenggara/ChIP-AP).**_ Those found here are detailed step-by-step instructions with screenshots for users to set up ChIP-AP on modern OS'es who require a little extra support to get things running. If you run into issues while installing, this will almost certainly be because of previous configurations that are disrupting the installation process. While it'd be great if we can cater to every installation support request, unfortunately we cant as its only 2 of us and not a team supporting ChIP-AP. Do your best using Google to find a solution but if you're really stuck drop an issue request and we'll see what we can do to try and sort you out.  
 
 - For installing ChIP-AP on Windows 10 and Windows 11 (yes Windows!!!), the wiki can be found [here](https://github.com/JSuryatenggara/ChIP-AP/wiki/Windows-Installation-Guide).
-- For installing ChIP-AP on MacOS (Only Intel based Macs are officially supported for now), the wiki can be found [here](https://github.com/JSuryatenggara/ChIP-AP/wiki/MacOS-Installation-Guide).
+- For installing ChIP-AP on MacOS (Works on both Intel Macs and Apple-Silicon Macs), the wiki can be found [here](https://github.com/JSuryatenggara/ChIP-AP/wiki/MacOS-Installation-Guide).
 - For installing ChIP-AP on Linux (Only Ubuntu based editions have been tested), the wiki can be found [here](https://github.com/JSuryatenggara/ChIP-AP/wiki/Linux-Installation-Guide).
 - For installing ChIP-AP in a VirtualMachine Environment, refer to our [VM wiki](https://github.com/JSuryatenggara/ChIP-AP/wiki/Virtual-Machine-Installation-Guide).
 
